@@ -1,0 +1,1 @@
+Developed a document summarisation prototype comparing extractive TextRank with abstractive BART and Pegasus models. The project covers text preprocessing, long-document chunking, ROUGE evaluation, human assessment, hallucination analysis, performance measurement, and a Streamlit-based demonstration.
